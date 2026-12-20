@@ -1,0 +1,3 @@
+1. I used article because each project is a separate, self-contained item that can stand independently.
+2. Two possible reasons are an incorrect selector/property name and the CSS file not being linked correctly.
+3. box-sizing: border-box makes the declared width and height include padding and border, so the element's total size is easier to control.
